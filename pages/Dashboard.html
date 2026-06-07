@@ -1,11 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Dashboard</h1>
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard</title>
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <!-- <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet" /> -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+            rel="stylesheet" />
+
+        <link rel="stylesheet" href="../pages/component/heading.css">
+        <link rel="stylesheet" href="../pages/component/heading.css">
+        <link rel="stylesheet" href="../style/style.css">
+    </head>
+    <body dir="rtl">
+        <div class="dashboard d-flex">
+            <div class="sidebar col-2">
+                <div
+                    class="head text-center d-flex flex-column align-items-center justify-content-center mt-4">
+                    <i class="bi bi-car-front-fill px-3 py-2 "></i>
+                    <div class="title mt-2">
+                        <h3 class="fs-5 ">زيدان اكسسوار</h3>
+                        <h4 class="fs-6">نظام إدارة الاحترافي</h4>
+                    </div>
+                </div>
+                <div class="divider my-4"></div>
+                <ul class="flex-column list-unstyled">
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link active d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="Dashboard.html">
+                            <i class="bi bi-speedometer2"></i>
+                            لوحة التحكم
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="../pages/Prodects.html">
+                            <i class="bi bi-box-seam"></i>
+                            المنتجات
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="#">
+                            <i class="bi bi-receipt"></i>
+                            التصنيفات
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="Orders.html">
+                            <i class="bi bi-receipt"></i>
+                            الطلبات
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="Orders.html">
+                            <i class="bi bi-receipt"></i>
+                            الطلبات
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="Orders.html">
+                            <i class="bi bi-receipt"></i>
+                            التنبيهات
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a
+                            class="nav-link d-flex align-items-center gap-2 ms-3 px-2 py-3"
+                            href="Orders.html">
+                            <i class="bi bi-receipt"></i>
+                            الاعدادات</a>
+                    </li>
+                </ul>
+                <div class="divider2 "></div>
+                <div class="d-flex align-items-center gap-3 m-4 profile">
+                    <img src="../images/profile.jpeg" alt="Profile Picture"
+                        class="profile-pic w-25 rounded-circle">
+                    <div class="profile-info">
+                        <h5 class="text-white fs-6"> مصطفى زيدان</h5>
+                        <p>مدير النظام</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-10">
+                <div
+                    class="header d-flex align-items-center justify-content-between px-4 py-4">
+                    <div
+                        class="input d-flex align-items-center px-3 rounded-5 w-50">
+                        <i class="bi bi-search text-white"></i>
+                        <input type="text" class="form-control"
+                            placeholder="ابحث عن منتج...">
+                    </div>
+                    <div class="left d-flex align-items-center gap-4">
+                        <div class="icons d-flex align-items-center gap-4">
+                            <i class="bi bi-circle-half text-white"></i>
+                            <i class="bi bi-bell text-white"></i>
+                        </div>
+                        <div class="line"></div>
+                        <div class="hostory d-flex  gap-2">
+                            <span>2022</span>
+                            <i class="bi bi-calendar-date text-white "></i>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="boxs d-flex ">
+                    <div class="box d-flex align-items-center rounded-2 gap-3 "
+                        id="border">
+                        <div class=" ">
+                            <h3 class="fs-6">اجمالى المنتجات</h3>
+                            <p class="text-white fs-4" id="totalProduct">1,223 </p>
+                            <div class="d-flex gap-2">
+                                <i class="bi bi-graph-up-arrow text-success"></i>
+                                <p class="fs-6">+12% من الشهر السابق</p>
+                            </div>
+                        </div>
+                        <div class>
+                            <i class="bi bi-box-seam fs-3 p-2 rounded-3"></i>
+                        </div>
+                    </div>
+                    <div class="box d-flex align-items-center rounded-2 gap-3 "
+                        id="border">
+                        <div class=" ">
+                            <h3 class="fs-6">اجمالى المبيعات</h3>
+                            <p class="text-white fs-4">1,223</p>
+                            <div class="d-flex gap-2">
+                                <i class="bi bi-graph-up-arrow text-success"></i>
+                                <p class="fs-6">+12% من الشهر السابق</p>
+                            </div>
+                        </div>
+                        <div class>
+                            <i class="bi bi-cash-stack fs-3 p-2 rounded-3"></i>
+                        </div>
+                    </div>
+                    <div class="box d-flex align-items-center rounded-2 gap-3"
+                        id="border">
+                        <div class=" ">
+                            <h3 class="fs-6"> ارباح الشهر</h3>
+                            <p class="text-white fs-4">1,223</p>
+                            <div class="d-flex gap-2">
+                                <i class="bi bi-graph-down-arrow color"></i>
+                                <p class="fs-6 color">+12% من الشهر السابق</p>
+                            </div>
+                        </div>
+                        <div class>
+                            <i class="bi bi-bar-chart-line fs-3 p-2 rounded-3 color"></i>
+                        </div>
+                    </div>
+                    <div class="box d-flex align-items-center rounded-2 gap-3 "
+                        id="border">
+                        <div class=" ">
+                            <h3 class="fs-6"> تنبيه مخزون منخفضه</h3>
+                            <p class="text-white fs-4">14 منتجا</p>
+                            <div class="d-flex gap-2">
+                                <i
+                                    class="bi bi-exclamation-triangle color "></i>
+                                <p class="fs-6 color">تحتاج اعاده طلب فوريه   </p>
+                            </div>
+                        </div>
+                        <div class>
+                            <i class="bi bi-cart-x fs-3 p-2 rounded-3 color"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container-fluid">
+                    <div class="row g-4 mx-2">
+
+                        <!-- ══ RIGHT: Bar chart card ══ -->
+                        <div class="col-12 col-md-8">
+                            <div class="dashboard-card h-100">
+
+                                <!-- Header row -->
+                                <div
+                                    class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
+                                    <div class="tab-toggle btn-group"
+                                        role="group">
+                                        <button id="btnMonthly" type="button"
+                                            class="btn btn-primary"
+                                            onclick="switchView('monthly')">شهري</button>
+                                        <button id="btnYearly" type="button"
+                                            class="btn btn-outline-secondary"
+                                            onclick="switchView('yearly')">سنوي</button>
+                                    </div>
+                                    <div class="text-end">
+                                        <div class="card-title-ar">تحليلات
+                                            المبيعات السنوية</div>
+                                        <div class="card-subtitle-ar">مقارنة
+                                            أداء المبيعات على مدار العام</div>
+                                    </div>
+                                </div>
+
+                                <!-- Bar chart -->
+                                <canvas id="barChart" height="200"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- ══ LEFT: Donut card ══ -->
+                        <div class="col-12 col-md-4">
+                            <div class="dashboard-card h-100">
+                                <h2
+                                    class="card-title-ar text-center mb-3">الأكثر
+                                    مبيعاً</h2>
+
+                                <!-- Donut chart -->
+                                <div class="donut-wrapper">
+                                    <canvas id="donutChart"></canvas>
+                                    <div class="donut-label">
+                                        <span class="pct">65%</span>
+                                        <span class="sub">الإضاءة</span>
+                                    </div>
+                                </div>
+
+                                <!-- Legend list-group style -->
+                                <div class="mt-2">
+                                    <div class="legend-item">
+                                        <div
+                                            class="d-flex align-items-center gap-2">
+                                            <span class="legend-dot"
+                                                style="background:#6c8ebf;"></span>
+                                            <span class="legend-name">مصابيح LED
+                                                أمامية</span>
+                                        </div>
+                                        <span class="legend-val">420
+                                            مبيعة</span>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div
+                                            class="d-flex align-items-center gap-2">
+                                            <span class="legend-dot"
+                                                style="background:#e88a6a;"></span>
+                                            <span class="legend-name">أنظمة
+                                                حماية الطلاء</span>
+                                        </div>
+                                        <span class="legend-val">185
+                                            مبيعة</span>
+                                    </div>
+                                    <div class="legend-item">
+                                        <div
+                                            class="d-flex align-items-center gap-2">
+                                            <span class="legend-dot"
+                                                style="background:#7a7a8c;"></span>
+                                            <span class="legend-name">إطارات
+                                                أداء عالٍ</span>
+                                        </div>
+                                        <span class="legend-val">112
+                                            مبيعة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="bills">
+                    <div class="row g-4 m-4">
+
+                        <!-- ══ RIGHT: Bar chart card ══ -->
+                        <div class=" col-12 col-md-6">
+                            <div class="bill rounded" 
+                            id="border">
+                                <div
+                                    class="head d-flex align-items-center justify-content-between my-3">
+                                    <h2 class="text-white fs-5">احدث
+                                        الفواتير</h2>
+                                    <button class="border-0" >عرض الكل</button>
+                                </div>
+                                <table class="w-100">
+                                    <thead>
+                                        <tr class="w-100 text-white ">
+                                            <th>رقم الفاتورة</th>
+                                            <th>اسم العميل</th>
+                                            <th>التاريخ</th>
+                                            <th>المبلغ</th>
+                                            <th>الحالة</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-white">
+                                        <tr>
+                                            <td>#00123</td>
+                                            <td>أحمد علي</td>
+                                            <td>منذ 2 يوم</td>
+                                            <td>$250.00</td>
+                                            <td><span
+                                                    class="status paid">مدفوعة</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#00124</td>
+                                            <td>سارة محمد</td>
+                                            <td>منذ 1 يوم</td>
+                                            <td>$150.00</td>
+                                            <td><span class="status pending">قيد
+                                                    الانتظار</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>#00125</td>
+                                            <td>خالد حسن</td>
+                                            <td>منذ 3 أيام</td>
+                                            <td>$300.00</td>
+                                            <td><span
+                                                    class="status paid">مدفوعة</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- ══ LEFT: Donut card ══ -->
+                        <div class=" col-12 col-md-6 ">
+                            <div class="bill p-4 rounded " id="border">
+                                <div class="head d-flex align-items-center justify-content-between mb-3 border-bottom border-secondary">
+                                    <h2 class="text-white fs-5">نشاط المبيعات الاخير</h2>
+                                    <button class="border-0">المزيد</button>
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between my-3">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="../images/unnamed.png" alt>
+                                        <div>
+                                            <h2 class="text-white"> اطارات ميشلان pilot sport 45 </h2>
+                                            <p >تم بيع 20 وحدة</p>
+                                        </div>
+                                    </div>
+                                    <div >
+                                        <h3 >3,200 ر.س</h3>
+                                        <p>منذ 3 أيام</p>
+                                    </div>
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between my-3">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="../images/unnamed.png" alt>
+                                        <div>
+                                            <h2 class="text-white">مصابيح LED أمامية</h2>
+                                            <p >تم بيع 20 وحدة</p>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h3>3,200 ر.س</h3>
+                                        <p>منذ 3 أيام</p>
+                                    </div>
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between my-3">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="../images/unnamed.png" alt>
+                                        <div class="df">
+                                            <h2 class="text-white">مصابيح LED أمامية</h2>
+                                            <p>تم بيع 20 وحدة</p>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h3>3,200 ر.س</h3>
+                                        <p >منذ 3 أيام</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <script
+            src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script src="../style/script/Dashboard.js"></script>
+
+    </body>
 </html>
